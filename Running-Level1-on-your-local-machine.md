@@ -15,7 +15,7 @@ Open the terminal in your code editor and run `yarn`
 This will install the dependencies for the project on your machine.
 
 **Step 5:**
-Reach out to @raykanani to get the .env file data. This data needs to be kept private as it provides access to read, write, and delete database columns and tables.
+Reach out to @raykanani to get the .env.local file data. This data needs to be kept private as it provides access to read, write, and delete database columns and tables.
 
 **Step 6:**
 Run `npx run dev`
